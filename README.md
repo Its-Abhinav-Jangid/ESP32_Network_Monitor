@@ -2,7 +2,7 @@
 
 ## Demo Video
 
-[LINK]("https://youtu.be/e7RuKNYMgQQ")
+### [LINK](https://youtu.be/e7RuKNYMgQQ)
 
 First, a huge thanks to phantom hackatime for letting me rediscover the joy of coding after a long time ❤️.
 The project was a great a experience of learning, building and optimizing.
@@ -39,7 +39,7 @@ However **the project has only been tested on an ESP 32 S3**
 
 To run this on your own board:
 
-- Flash it with micropython [Micropython website](https://micropython.org/download/) according to your board with your preferred method, I used [Thonny]("https://thonny.org/") with this [youtube tutorial]("https://www.youtube.com/watch?v=qoogOzSM0cM")
+- Flash it with micropython [Micropython website](https://micropython.org/download/) according to your board with your preferred method, I used [Thonny](https://thonny.org/) with this [youtube tutorial](https://www.youtube.com/watch?v=qoogOzSM0cM)
 
 - Create your secrets.py file in this format:
 
